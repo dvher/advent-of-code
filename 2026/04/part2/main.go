@@ -47,7 +47,7 @@ func getInstructions(s string) int {
 }
 
 func main() {
-	scanner := readFile("input3.txt")
+	scanner := readFile("input.txt")
 
 	builder := strings.Builder{}
 
